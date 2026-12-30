@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value. Mainnet: **not tested (label B)**.
 >
 > **Part of [tn-master](https://github.com/STP-KAS/tn-master)**, the map of every TN10 storm. Named by the [11 Oct naming rule](https://github.com/STP-KAS/tn-master/blob/main/repos/INDEX.md): `tn10-storm-YYYY-MM-DD`.
@@ -82,3 +86,12 @@ The old names [go/GO-BUILD.md](go/GO-BUILD.md) and [go/GO-MINI.md](go/GO-MINI.md
 The desk night closed at 04:50 UTC on 8 Nov 2026. Every desk phase ended on its clock. The scores, the ramp stop, and the load mean under the report line are in [logs/METHOD.md](logs/METHOD.md). Mini's three count files are in [counts/mini/](counts/mini/README.md), commit 6e5f086 at 2026-11-08T07:27:53Z. The hash rows reached GitHub at the times in [hashes/README.md](hashes/README.md). A number from this night is a rehearsal result. The counted storm is the next repo.
 
 Counts only. No key, seed, txid, covenant id, address, host or port in this repo.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
