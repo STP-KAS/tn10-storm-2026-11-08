@@ -1,11 +1,20 @@
 # Disclaimer
 
-> **Experimental. We are just trying this.**
->
-> We test, we write down what we think we saw, and that is the whole product. A number here is not the truth. A chart is not the truth. Any other sentence that sounds sure of itself is not the truth either. Do not count any of it as a claim.
+**Experimental only. Not a product.**
 
-**Experimental. Not advice.** This repo is the record of a failed Kaspa **Testnet-10** window and the rehearsal that follows it. The 7 Nov 2026 window did not run. The rehearsal stands on its own. The pastes are [GO-DESK.md](GO-DESK.md) and [GO-MINI.md](GO-MINI.md). tKAS has no value. Nothing here is a mainnet result, a fee to copy, or a product. Never share a seed. Do not use wallet integrations from this GitHub.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-**Certainty labels:** **A** = measured on TN10 and in the linked files. **B** = same node code, so it probably applies elsewhere, but not tested there. **C** = opinion or guess.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-We do not claim this write-up is the truth about the network. It is the record of a start that did not happen, and of the rehearsal that followed. The desk night closed on 8 Nov 2026. A number from that night is a rehearsal result.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
